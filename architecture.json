@@ -1,0 +1,77 @@
+{
+  "book_id": "renaissance-northern-philosophical-dialogue-power-corruption",
+  "title": "The Silence of a Price Paid",
+  "tagline": "In a city of rain and ledgers, a merchant's final calculation reveals the true cost of power, honor, and the debts that outlive a man.",
+  "target_words": 67491,
+  "actual_words": 67491,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "Moral Accounting and Debt",
+    "The Corruption of Commerce and Power",
+    "The Weight of Legacy and Finality",
+    "The Search for Truth in a World of Ledgers"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "Of Stone and Final Ledgers",
+      "words": 5624
+    },
+    {
+      "ch": 2,
+      "title": "The Owl's Dusty Sweetness",
+      "words": 5624
+    },
+    {
+      "ch": 3,
+      "title": "A Fortress of Aspirational Gentility",
+      "words": 5624
+    },
+    {
+      "ch": 4,
+      "title": "The Polite Italian Inquiry",
+      "words": 5624
+    },
+    {
+      "ch": 5,
+      "title": "The Lung Between Breaths",
+      "words": 5624
+    },
+    {
+      "ch": 6,
+      "title": "The Metallic Perspiration",
+      "words": 5624
+    },
+    {
+      "ch": 7,
+      "title": "A Theorem Proven in Ruin",
+      "words": 5624
+    },
+    {
+      "ch": 8,
+      "title": "The Substance of Spent Light",
+      "words": 5624
+    },
+    {
+      "ch": 9,
+      "title": "The Silence of a Price Paid",
+      "words": 5624
+    },
+    {
+      "ch": 10,
+      "title": "The Condition of the Will",
+      "words": 5624
+    },
+    {
+      "ch": 11,
+      "title": "Ink Still Wet on the World",
+      "words": 5624
+    },
+    {
+      "ch": 12,
+      "title": "A First True Ledger",
+      "words": 5624
+    }
+  ]
+}
